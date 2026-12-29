@@ -1,0 +1,9 @@
+{
+  "name": "WLPE Fields Manager",
+  "type": "plugin",
+  "name_in_evo": "WLPE Fields Manager",
+  "category": "For users",
+  "description": "Shows, adds, renames and deletes the custom fields of WebLoginPE, with a backup before every deletion",
+  "author": "Nicola1971",
+  "image": "assets/modules/wlpefieldsmanager/thumb.webp"
+}
