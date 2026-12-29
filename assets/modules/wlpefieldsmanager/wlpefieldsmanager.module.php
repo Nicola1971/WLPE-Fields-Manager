@@ -1,6 +1,6 @@
 <?php
 /**
- * WLPE Fields Manager 1.1.0 for Evolution CMS 1.4.x, part of WebLoginPEFields
+ * WLPE Fields Manager 1.0.0 for Evolution CMS 1.4.x
  *
  * Included by the module code (install/assets/modules/WLPEFieldsManager.tpl)
  * inside evalModule(): the module properties are local variables.
@@ -18,7 +18,7 @@ require_once $wfmPath . 'classes/WlpeFieldsManager.php';
 require_once $wfmPath . 'classes/WlpeFieldsUsage.php';
 require_once $wfmPath . 'classes/WlpeFieldsBackups.php';
 
-$wfmVersion = '1.1.0';
+$wfmVersion = '1.0.0';
 $wfmModuleId = isset($_GET['id']) ? (int)$_GET['id'] : 0;
 $wfmLang = wfm_load_lang($wfmPath . 'lang/', wfm_cfg($modx, 'manager_language', 'english'));
 $wfmTab = isset($_GET['wfm_tab']) && in_array($_GET['wfm_tab'], array('fields', 'backups', 'help'), true) ? $_GET['wfm_tab'] : 'fields';

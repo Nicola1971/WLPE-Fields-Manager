@@ -262,7 +262,7 @@ class WlpeFieldsManager
         return $set;
     }
 
-    /** the table of the plugin of this package, or the default one of WebLoginPE */
+    /** the table set in the WebLoginPEFields plugin, or the default one of WebLoginPE */
     private function pluginTable()
     {
         foreach ($this->rows('SELECT properties FROM ' . $this->modx->getFullTableName('site_plugins')
