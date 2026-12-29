@@ -1,4 +1,4 @@
-# WebLoginPEFields
+# WLPE Fields Manager
 **WLPE Fields Manager** module keeps WebLoginPE fields in order: add, rename and delete them without opening the database.
 
 **more info and instructions:** https://www.tattoocms.it/extras/plugins/webloginpefields.html
